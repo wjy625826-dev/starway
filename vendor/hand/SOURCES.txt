@@ -1,0 +1,16 @@
+Aurora Run / hand tracking
+
+The Google MediaPipe runtime files are distributed unmodified. LICENSE and NOTICE are copied from the npm release. The application uses the Hand Landmarker only. track.js is the local game worker.
+
+Project     https://github.com/google-ai-edge/mediapipe
+API         https://developers.google.com/edge/mediapipe/solutions/vision/hand_landmarker?tab=Web
+Package     @mediapipe/tasks-vision 1.5.0 (Apache-2.0)
+Archive     https://registry.npmjs.org/@mediapipe/tasks-vision/-/tasks-vision-1.5.0.tgz
+Integrity   sha512-xO/MMBsBGxJAdFMWOh4B95tPC4sP1p7qIYL3M3Is69r/h7/Vc0dfYAj4+MQRXQDG8TwwPzflgldiH/2FGrX6EQ==
+Runtime     vision_bundle.mjs, wasm/vision_wasm_internal.js, wasm/vision_wasm_internal.wasm
+
+Model       Google MediaPipe Hand Landmarker, full FP16, version 1
+Download    https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task
+SHA-256     fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1
+
+The game processes camera frames on device when enabled. The provider's privacy notice is included at the beginning of NOTICE.
